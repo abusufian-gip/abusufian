@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* <!-- ==========navber start ================ --> */
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+nav{
+ background: #FEF3ED;
+}
+.box{
+    display: flex;
+    align-items: center;
+   
+    padding: 40px 0px;
+}
+.logo-part{
+    width: 25%;
+}
+.menu-part{
+    width: 50%;
+}
+.button-part{
+    width: 25%;
+    text-align: right;
+}
+.menu-part ul {
+    list-style: none;
+    display: flex;
+    column-gap: 35px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #7081B9;
+    font-family: "Inter", sans-serif;
+}
+.button-part button{
+    padding: 10px 35px;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #00BCD4;
+    font-weight: 600;
+    border: 2px solid #FFFFFF;
+    font-family: "Inter", sans-serif;
+
+
+} 
+/* <!-- =========================navber end=============================== --> */
+/* <!-- =========================banner start=============================== --> */
+.banner{
+    background: #FEF3ED;
+}
+.banner .left-part{
+        width: 40%;
+    
+
+}
+.banner .right-part{
+    width: 60%;
+    text-align: center;
+    
+}
+.banner h2{
+    font-size: 32px;
+    font-weight: 700;
+     font-family: "Inter", sans-serif;
+     color: #FFC835;
+}
+.banner h1{
+    font-size: 54px;
+    font-weight: 700;
+     font-family: "Frank Ruhl Libre", serif;
+    color: black;
+    padding-top: 16px;
+    padding-bottom: 29px;
+}
+.banner button{
+    padding: 13px 25px;
+    border: 2px solid black;
+    border-radius: 5px;
+    background: #00BCD4;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+/* <!-- ========================banner end============================== --> */
+ /* <!-- ======================= details start============================= --> */
+.details-part .left-part1{
+    width: 60%;
+}
+.details-part .right-part1{
+    width: 40%;
+}
+/* .details-part .image-section{
+    size: 40px;
+} */
+.details-part .left-part1 h2{
+    font-size: 35px;
+    font-weight: 500;
+    color: #172D51;
+    font-family: "Frank Ruhl Libre", serif;
+}
+.details-part .left-part1 p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #303E67;
+    font-family: "Inter", sans-serif;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+.details-part .right-part1{
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    color: #7081B9;
+    text-align: left;
+}
+
+.info-row{
+    display: flex;
+    margin-bottom: 12px;
+    align-items: center;
+}
+
+.label{
+    width: 160px;
+}
+
+.colon{
+    width: 20px;
+    text-align: center;
+}
+
+.value{
+    flex: 1;
+}
+
+ /* <!-- ======================= details end ======================= --> */
+
+ /* <!-- ======================= android start ======================= --> */
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;  
+  gap: 15px;                 
+  padding: 10px;
+  max-width: 1140px;         
+  margin: 0 auto;            
+}
+
+.skills-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  padding: 15px 15px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05); 
+  border: 1px solid #eaeaea;
+  flex: 0 0 220px;  
+}
+ /* <!-- ======================== android end ========================= --> */
+
+ /* <!-- =========================service part start==================== --> */
+ .service-part{
+   text-align: center;
+   display: block;
+   justify-content: center;
+   align-items: center;
+   padding-left: 25%;
+
+ }
+ .service-part .staittle{
+    font-size: 16px;
+    font-family:"Inter", sans-serif ;
+    font-weight: 500;
+  color:#69C380;
+ }
+ .service-part  h1{
+    font-size: 32px;
+    font-family:"Inter", sans-serif ;
+    font-weight: 600;
+  color:#172D51;
+ }
+ .service-part p{
+    font-size: 14px;
+    font-family:"Inter", sans-serif ;
+    font-weight: 400;
+  color:#4e4d4d;
+ 
+ }
+  /* <!-- =========================service part start==================== --> */
+
+   /* <!-- =========================Feature part start==================== --> */
+
+
+.features-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;   
+  gap: 30px;                 
+  padding: 40px 20px;
+  background-color: #f8f9fa;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: #ffffff;
+  padding: 30px;             
+  border-radius: 4px;      
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08); 
+  text-align: left;          
+  
+  
+  flex: 1 1 calc(33.333% - 30px); 
+  min-width: 280px;          
+  box-sizing: border-box;
+}
+
+.icon-wrapper {
+  margin-bottom: 20px;      
+}
+
+.feature-icon {
+  width: 45px;              
+  height: auto;
+  display: block;
+}
+
+.feature-title {
+  margin: 0 0 15px 0;        
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e50;          
+  font-family: "Inter", sans-serif;
+}
+
+
+.feature-text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;         
+  color: #555555;          
+  font-family: "Inter", sans-serif;
+}
+ /* <!-- =========================Feature part end================================== --> */
